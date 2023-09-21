@@ -4,7 +4,7 @@ This Arduino sketch is an example of how to use the Blynk platform to control LE
 
 Library Includes: The code includes necessary libraries for working with the ESP8266 board and Blynk platform. ESP8266WiFi.h is for WiFi connectivity, and BlynkSimpleEsp8266.h is for connecting to the Blynk cloud.
 
-Wi-Fi Credentials: You should replace "client" and "vijay123" with your Wi-Fi network's SSID and password.
+Wi-Fi Credentials: You should replace "UR wifi name" and "password" with your Wi-Fi network's SSID and password.
 
 Blynk Authentication Token: The Blynk authentication token (BLYNK_AUTH_TOKEN) is used to authenticate your device with the Blynk server. You should replace it with your own token obtained from the Blynk app.
 
